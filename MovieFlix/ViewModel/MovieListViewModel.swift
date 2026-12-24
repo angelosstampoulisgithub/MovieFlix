@@ -4,29 +4,41 @@
 //
 //  Created by Angelos Staboulis on 24/8/26.
 //
-
+import Observation
 import Foundation
 import SwiftUI
 
 @MainActor
-final class MovieListViewModel: ObservableObject {
-    @Published var movies: [Movie] = []
-    @Published var isLoading = false
+@Observable
+final class MovieListViewModel{
+
+    var movies: [Movie] = []
+    var isLoading = false
+    var errorMessage: String?
 
     private let service: MovieServiceProtocol
 
-    init(service: MovieServiceProtocol = MovieService()) {
+    init(service: MovieServiceProtocol) {
         self.service = service
     }
 
     func load() async {
+        guard !isLoading else { return }
+
         isLoading = true
-        defer { isLoading = false }
+        errorMessage = nil
+
+        defer {
+            isLoading = false
+        }
 
         do {
             movies = try await service.fetchPopular()
+        } catch is CancellationError {
+            return
         } catch {
-            print("Error loading movies:", error)
+            errorMessage = error.localizedDescription
         }
     }
+
 }

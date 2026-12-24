@@ -1,0 +1,12 @@
+//
+//  Configuration.xcconfig
+//  MovieFlix
+//
+//  Created by Angelos Staboulis on 24/12/26.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+Apikey = "02bfa4c78ae850392758a84369d9e19c"
+

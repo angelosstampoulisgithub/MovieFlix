@@ -21,6 +21,8 @@
 		D616FD20303CD6030043C114 /* MovieDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D616FD1F303CD6030043C114 /* MovieDetailView.swift */; };
 		D616FD24303CD9560043C114 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = D616FD22303CD9560043C114 /* Movie.swift */; };
 		D616FD25303CD9560043C114 /* MovieResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = D616FD23303CD9560043C114 /* MovieResponse.swift */; };
+		D6FCD68230DD9EF10007A03B /* AppConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6FCD68130DD9EF10007A03B /* AppConfiguration.swift */; };
+		D6FCD68430DDA1BF0007A03B /* Configuration.xcconfig in Resources */ = {isa = PBXBuildFile; fileRef = D6FCD68030DD9E220007A03B /* Configuration.xcconfig */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -58,6 +60,9 @@
 		D616FD1F303CD6030043C114 /* MovieDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailView.swift; sourceTree = "<group>"; };
 		D616FD22303CD9560043C114 /* Movie.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
 		D616FD23303CD9560043C114 /* MovieResponse.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MovieResponse.swift; sourceTree = "<group>"; };
+		D6FCD68030DD9E220007A03B /* Configuration.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Configuration.xcconfig; sourceTree = "<group>"; };
+		D6FCD68130DD9EF10007A03B /* AppConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfiguration.swift; sourceTree = "<group>"; };
+		D6FCD68330DDA01A0007A03B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -108,6 +113,7 @@
 		D616FCE4303CD5070043C114 /* MovieFlix */ = {
 			isa = PBXGroup;
 			children = (
+				D6FCD68330DDA01A0007A03B /* Info.plist */,
 				D616FD21303CD9560043C114 /* Models */,
 				D616FD1C303CD5D70043C114 /* Views */,
 				D616FD17303CD5800043C114 /* ViewModel */,
@@ -115,6 +121,7 @@
 				D616FCE5303CD5070043C114 /* MovieFlixApp.swift */,
 				D616FCE9303CD50A0043C114 /* Assets.xcassets */,
 				D616FCEB303CD50A0043C114 /* Preview Content */,
+				D6FCD68030DD9E220007A03B /* Configuration.xcconfig */,
 			);
 			path = MovieFlix;
 			sourceTree = "<group>";
@@ -148,6 +155,7 @@
 			isa = PBXGroup;
 			children = (
 				D616FD15303CD56E0043C114 /* MovieService.swift */,
+				D6FCD68130DD9EF10007A03B /* AppConfiguration.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
@@ -284,6 +292,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D6FCD68430DDA1BF0007A03B /* Configuration.xcconfig in Resources */,
 				D616FCED303CD50A0043C114 /* Preview Assets.xcassets in Resources */,
 				D616FCEA303CD50A0043C114 /* Assets.xcassets in Resources */,
 			);
@@ -316,6 +325,7 @@
 				D616FD16303CD56E0043C114 /* MovieService.swift in Sources */,
 				D616FD1E303CD5EF0043C114 /* MovieListView.swift in Sources */,
 				D616FD19303CD58F0043C114 /* MovieListViewModel.swift in Sources */,
+				D6FCD68230DD9EF10007A03B /* AppConfiguration.swift in Sources */,
 				D616FD25303CD9560043C114 /* MovieResponse.swift in Sources */,
 				D616FD24303CD9560043C114 /* Movie.swift in Sources */,
 				D616FD1B303CD5AD0043C114 /* NavigationModel.swift in Sources */,
@@ -485,10 +495,12 @@
 				DEVELOPMENT_TEAM = K6LJCT8RAA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MovieFlix/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -514,10 +526,12 @@
 				DEVELOPMENT_TEAM = K6LJCT8RAA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MovieFlix/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

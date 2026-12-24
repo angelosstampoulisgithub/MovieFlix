@@ -9,7 +9,7 @@ import Foundation
 import SwiftUI
 
 struct MovieListView: View {
-    @StateObject private var vm = MovieListViewModel()
+    @State private var vm = MovieListViewModel(service:MovieService(apiKey:AppConfiguration.apikey))
     @EnvironmentObject var nav: NavigationModel
 
     var body: some View {
